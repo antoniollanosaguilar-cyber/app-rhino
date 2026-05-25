@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Gradientes de diseño premium -->
+    <linearGradient id="primary-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+    <radialGradient id="glow-grad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#020617" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Fondo de brillo radial sutil -->
+  <circle cx="256" cy="256" r="256" fill="url(#glow-grad)" />
+
+  <!-- Caja exterior oscura glassmorphic -->
+  <rect x="32" y="32" width="448" height="448" rx="96" fill="#0b1329" stroke="#1e293b" stroke-width="8" />
+
+  <g transform="translate(256, 256) scale(1.6)">
+    <!-- Caras del cubo isométrica en wireframe (estética 3D y CAD) -->
+    <!-- Cara Superior -->
+    <polygon points="0,-48 41.57,-24 0,0 -41.57,-24" fill="#0f172a" fill-opacity="0.6" stroke="url(#primary-grad)" stroke-width="3" stroke-linejoin="round" />
+    
+    <!-- Cara Izquierda -->
+    <polygon points="-41.57,-24 0,0 0,48 -41.57,24" fill="#090d16" fill-opacity="0.8" stroke="url(#primary-grad)" stroke-width="3" stroke-linejoin="round" />
+    
+    <!-- Cara Derecha -->
+    <polygon points="0,0 41.57,-24 41.57,24 0,48" fill="#111827" fill-opacity="0.7" stroke="url(#primary-grad)" stroke-width="3" stroke-linejoin="round" />
+
+    <!-- Vértices con esferas de snap (estilo software de modelado) -->
+    <circle cx="0" cy="-48" r="4.5" fill="#22c55e" />
+    <circle cx="41.57" cy="-24" r="4.5" fill="#06b6d4" />
+    <circle cx="-41.57" cy="-24" r="4.5" fill="#06b6d4" />
+    <circle cx="0" cy="0" r="5" fill="#ef4444" />
+    <circle cx="0" cy="48" r="4.5" fill="#06b6d4" />
+    <circle cx="41.57" cy="24" r="4.5" fill="#06b6d4" />
+    <circle cx="-41.57" cy="24" r="4.5" fill="#06b6d4" />
+
+    <!-- Línea de cota isométrica interactiva de demostración -->
+    <line x1="0" y1="0" x2="0" y2="48" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="4,3" />
+  </g>
+</svg>
